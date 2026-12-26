@@ -20,8 +20,8 @@ Due formati storici, un solo Nexus: scopri i giochi, guarda i duelli in video, c
 |---|---|---|
 | **Formato** | Edison 2010 | H.A.T. 2014 |
 | **Carte** | 216 | 600 |
-| **Android** | [Scarica l'APK](https://github.com/liguori-softworks/Nexus-Edison/releases/latest) | [Scarica l'APK](https://github.com/liguori-softworks/Nexus-Edison-H.A.T./releases/latest) |
-| **iPhone** | [Gioca da Safari](https://liguori-softworks.github.io/Nexus-Edison/) | [Gioca da Safari](https://liguori-softworks.github.io/Nexus-Edison-H.A.T./) |
+| **Android** | [Scarica l'APK](https://github.com/liguori-softworks/Nexus-Edison/releases/latest) | [Scarica l'APK](https://github.com/liguori-softworks/Nexus-H.A.T./releases/latest) |
+| **iPhone** | [Gioca da Safari](https://liguori-softworks.github.io/Nexus-Edison/) | [Gioca da Safari](https://liguori-softworks.github.io/Nexus-H.A.T./) |
 
 **In entrambi i giochi**
 
