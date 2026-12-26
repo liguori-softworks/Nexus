@@ -15,6 +15,8 @@
 @font-face{font-family:Gunterz;src:url(gunterz-bold-italic.woff2) format("woff2");font-weight:700;font-style:italic;font-display:swap}
 @font-face{font-family:"Gunterz Dritto";src:url(gunterz-medium.woff2) format("woff2");font-weight:500;font-display:swap}
 @font-face{font-family:"Gunterz Dritto";src:url(gunterz-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+/* À disegnata sulla A del Gunterz */
+@font-face{font-family:"Gunterz Dritto";src:url(data:font/woff2;base64,d09GMk9UVE8AAAK4AAwAAAAABVgAAAJuAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAADYI3GhQbIBwqBmAANAE2AiQDCAQGBYNUByAbhAQArgfsYCx+i2Lk0ByaRUvFHRp6ULw1PN/q1Eao5PA8zuX7aTpAcGNLROqUGqByJ9TYKAQ1To8PrtXsNSXQ4FU1ZW2G+PErPel/ACRvtbvZjjaYdFXLNORA08cs7LoonMuqr8ze/+e0nnRsVBPX1A/iKHuRF3+RzkWfR4JUgU1wwPO1QAq20d90mwShVzCsluoXnXXxparNglaISFbHdLL6K2Bxevmh4caJ52/XBkNegRApdbL5zxEnVzl5lpOifYkxVuOW219kVsORuclsRLCIxHWsGlecbLyiCnridGx9l60fr9zCEWO92F0vNpPkI4ea3kwkJRMpYrhATWQkwn8KAEWYRFRtnOeyVbPFbiPmDG5ituH4IN8d509/jYdDvlNf/w7ZxPm6yDfDcc5H8ROdGUIk02zBC9+3w45GgBgAQLAOcUTt/U7aOkYrcKABQsGBVbvTtSzS4OWCqNqu1a2CbdM31RRA7zqyQELKALYAFhzDzzHH6lCY/OosOQV4/CqvR1IAYgIUYAEpmBGbaKEAQINSPA6FhBFqJgAuK2B/PnSuur+IaOsN4OocLQCv43eGVaDDECJQAAjorGADYNUwgKQVEEBVqQmq7VyGQAHhzJgRHQm4YI4IRZCIIoJdxML1RTRlohCbLKlI3jBqpIsmw2r86/EUER8XP0iCGAniIGcNGTEXhmJEjb1FQOokiX4sYRg3G7wlo3y7RugsZ0irPZ4iYZDGiedv1wZDXjvTyWo5W/Qn3bPHFtjceOHF0EicCDEEi91diRZ5FT3s2StW9axFOqMscVKZuagjxh6etSrLw3VGZoArtBoA) format("woff2");font-weight:700;unicode-range:U+C0}
 @font-face{font-family:"Source Sans";src:url(source-sans.woff2) format("woff2");font-weight:200 900;font-display:swap}
 
 :root{
@@ -155,7 +157,7 @@ h2 svg,h3 svg,.fascia p svg,.evento p svg{display:block;width:100%;height:auto;o
 .online>img{position:absolute;z-index:-2;width:130%;max-width:none;height:auto;left:-6%;top:50%;transform:translateY(-34%);opacity:.62}
 .online::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0a1e5cf2,#143aa0db 55%,#2563ebb8)}
 .scelte{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,5vw,96px);width:100%;max-width:1240px}
-.scelta{display:grid;grid-row:span 2;grid-template-rows:auto auto;grid-template-rows:subgrid;justify-items:center;row-gap:clamp(12px,2.2vh,26px)}
+.scelta{display:grid;grid-row:span 3;grid-template-rows:auto auto auto;grid-template-rows:subgrid;justify-items:center;row-gap:clamp(12px,2.2vh,26px)}
 .scelta .logo{width:min(100%,36vh,340px);height:auto;align-content:start}
 .riquadro{width:100%;display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink);background:#fff}
 .riquadro a{display:grid;justify-items:center;gap:8px;padding:clamp(14px,2.2vh,28px) 10px;text-decoration:none;transition:background .15s,color .15s}
@@ -165,6 +167,10 @@ h2 svg,h3 svg,.fascia p svg,.evento p svg{display:block;width:100%;height:auto;o
 .riquadro svg{width:clamp(52px,4.6vw,74px);height:auto}
 .riquadro b{font:700 clamp(17px,1.5vw,25px)/1 "Gunterz Dritto",sans-serif;margin-top:6px}
 .riquadro small{font-size:clamp(16px,1.15vw,20px);font-weight:400;line-height:1.25}
+/* novità dell'ultima versione, larghe quanto i download */
+.novita{width:100%;display:grid;align-content:center;gap:9px;padding:clamp(13px,1.9vh,22px) clamp(14px,1.6vw,26px);border:1px solid var(--ink);background:#fff}
+.novita h3{font:700 clamp(17px,1.25vw,22px)/1 "Gunterz Dritto",sans-serif}
+.novita p{font-size:clamp(17px,1.2vw,21px);line-height:1.34;text-wrap:balance}
 
 /* ---------- footer ---------- */
 footer{background:#000;color:#fff;padding:clamp(36px,6vh,72px) var(--pad) calc(clamp(36px,6vh,72px) + env(safe-area-inset-bottom));display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,88px);align-items:center}
@@ -232,6 +238,11 @@ footer strong{font-weight:600}
   /* la fascia del titolo parte in linea con i testi e i riquadri sotto, e il titolo resta al centro */
   .testo .fascia::before{left:0}
   .testo .fascia svg{transform:translateX(calc(var(--pad)/2))}
+  /* con le novità sotto, la pagina download resta in una sola schermata */
+  #download{row-gap:clamp(12px,2.4vh,34px);padding-top:calc(var(--head) + clamp(14px,2.4vh,40px));padding-bottom:clamp(14px,2.4vh,40px)}
+  #download .larga{padding-block:clamp(18px,3vh,46px)}
+  .scelta{row-gap:clamp(10px,1.7vh,22px)}
+  .scelta .logo{width:min(100%,31vh,340px)}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -345,12 +356,20 @@ footer strong{font-weight:600}
         <a data-repo="Nexus-Edison" href="https://github.com/liguori-softworks/Nexus-Edison/releases/latest" aria-label="Scarica Nexus per Android"><svg viewBox="0 0 1000 1000"><use href="#i-android"/></svg><b>ANDROID</b><small>Scarica l’APK</small></a>
         <a href="https://liguori-softworks.github.io/Nexus-Edison/" aria-label="Gioca a Nexus su iPhone"><svg viewBox="0 0 1000 1000"><use href="#i-ios"/></svg><b>iOS</b><small>Gioca da Safari</small></a>
       </div>
+      <div class="novita" data-novita="Nexus-Edison" data-versione="0.9.7">
+        <h3>NOVITÀ 0.9.7</h3>
+        <p>Folder e playmat Ultra Pro e Ultimate Guard in sei colori, per ogni mazzo. Nuova animazione della mischiata e nuova grafica per gli Obiettivi.</p>
+      </div>
     </div>
     <div class="scelta">
       <div class="logo"><img class="ygo" src="logo-yugioh.webp" width="640" height="235" alt="Yu-Gi-Oh!"><img class="nx" src="logo-nexus.webp" width="860" height="284" alt="Nexus"><img class="hat" src="logo-hat-duel.webp" width="1000" height="141" alt="HAT Duel"></div>
       <div class="riquadro">
         <a data-repo="Nexus-H.A.T." href="https://github.com/liguori-softworks/Nexus-H.A.T./releases/latest" aria-label="Scarica Nexus HAT Duel per Android"><svg viewBox="0 0 1000 1000"><use href="#i-android"/></svg><b>ANDROID</b><small>Scarica l’APK</small></a>
         <a href="https://liguori-softworks.github.io/Nexus-H.A.T./" aria-label="Gioca a Nexus HAT Duel su iPhone"><svg viewBox="0 0 1000 1000"><use href="#i-ios"/></svg><b>iOS</b><small>Gioca da Safari</small></a>
+      </div>
+      <div class="novita" data-novita="Nexus-H.A.T." data-versione="1.0.2">
+        <h3>NOVITÀ 1.0.2</h3>
+        <p>Folder e playmat Ultra Pro e Ultimate Guard in sei colori, anche online. Nuova animazione della mischiata e nuove immagini per gli Obiettivi.</p>
       </div>
     </div>
   </div>
@@ -423,9 +442,36 @@ footer strong{font-weight:600}
   // il pulsante Android scarica sempre l'APK dell'ultima versione pubblicata su GitHub;
   // se GitHub non risponde resta il link alla pagina delle versioni
   function apk(){
+    // quando esce una versione nuova, il riquadro prende il testo dalla release:
+    // la frase sotto il titolo se c'è, altrimenti la prima voce di ogni gruppo
+    function novita(box, j){
+      var v = (/\d+(\.\d+)+/.exec(j.name || '') || [])[0];
+      if (!box || !v || v === box.dataset.versione) return;
+      var intro = '', voci = [], gruppo = '', salta = false, presa = false;
+      String(j.body || '').split(/\r?\n/).forEach(function(riga){
+        var t = riga.replace(/<[^>]*>/g, '').replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1').trim(), m;
+        var pulito = t.replace(/[*_`]/g, '').trim();
+        if (!pulito) return;
+        if (/^##?\s/.test(t)) return;
+        if ((m = /^#{3,}\s*(.+)$/.exec(pulito)) || (m = /^\*\*([^*]+)\*\*:?$/.exec(t))) { gruppo = m[1].replace(/:$/, '').trim(); salta = /aggiornament|installa|download/i.test(gruppo); presa = false; return; }
+        if (salta) return;
+        if (/^[-*+]\s/.test(t)) { if (!presa) voci.push((gruppo ? gruppo + ': ' : '') + t.replace(/^[-*+]\s+/, '').replace(/[*_`]/g, '')); presa = true; }
+        else if (!intro && !gruppo) intro = pulito;
+      });
+      var testo = '';
+      (intro ? [intro] : voci).join(' ').replace(/([.!?])\s+/g, '$1\n').split('\n').some(function(f){
+        if (testo && (testo + ' ' + f).length > 175) return true;
+        testo += (testo ? ' ' : '') + f;
+      });
+      if (testo.length > 190) testo = testo.slice(0, 187).replace(/\s+\S*$/, '') + '…';
+      box.dataset.versione = v;
+      box.querySelector('h3').textContent = 'NOVITÀ ' + v;
+      box.querySelector('p').textContent = testo; box.querySelector('p').hidden = !testo;
+    }
     [].forEach.call(document.querySelectorAll('[data-repo]'), function(a){
       fetch('https://api.github.com/repos/liguori-softworks/' + a.dataset.repo + '/releases/latest').then(function(r){ return r.json(); }).then(function(j){
         var f = (j.assets || []).filter(function(x){ return /\.apk$/i.test(x.name); })[0]; if (f) a.href = f.browser_download_url;
+        novita(document.querySelector('[data-novita="' + a.dataset.repo + '"]'), j);
       }).catch(function(){});
     });
   }
